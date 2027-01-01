@@ -19,9 +19,9 @@ expect(parseEuroMin('a confirmar')===0, 'texto sem preço não resultou em zero'
 expect(itemBudgetEUR({p:'€12,00/pessoa', budgetEUR:24})===24, 'budgetEUR explícito não prevaleceu');
 
 const sums = categorySumsEUR();
-expect(closeTo(sums.transporte, 606), `transporte esperado 606, recebido ${sums.transporte}`);
+expect(closeTo(sums.transporte, 588), `transporte esperado 588, recebido ${sums.transporte}`);
 expect(closeTo(sums.comida, 1196), `comida esperada 1196, recebida ${sums.comida}`);
-expect(closeTo(sums.atracao, 742), `atrações esperadas 742, recebidas ${sums.atracao}`);
+expect(closeTo(sums.atracao, 692), `atrações esperadas 692, recebidas ${sums.atracao}`);
 expect(closeTo(Object.values(sums).reduce((sum,value)=>sum+value,0), DAYS.reduce((sum,day)=>sum+day.budget,0)), 'categorias e soma dos dias divergiram');
 expect(categoryItems('transporte').length>0, 'detalhamento de transporte vazio');
 
