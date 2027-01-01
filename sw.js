@@ -1,4 +1,4 @@
-const CACHE_NAME = 'roteiro-italia-v43';
+const CACHE_NAME = 'roteiro-italia-v44';
 const APP_SHELL = [
   './',
   './index.html',
